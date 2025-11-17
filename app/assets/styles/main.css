@@ -1,0 +1,45 @@
+/* @import './reset'; */
+@import "tailwindcss";
+
+:root {
+    --font: "Montserrat", sans-serif;
+    --accent: #a18a68;
+    --black: #000;
+    --dark-gray: #707070;
+    --gray: #d8d8d8;
+    --white: #fff;
+    --dark-blue: oklch(12.9% 0.042 264.695);
+}
+
+body {
+    font-family: var(--font);
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-size: 16px;
+    line-height: 130%;
+    background-color: var(--dark-blue);
+    color: var(--white);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.title {
+    font-weight: 500;
+    font-size: 33px;
+    line-height: 130%;
+    color: var(--white)
+}
+
+.container {
+    max-width: 100%;
+    padding: 0 40px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+button {
+    cursor: pointer;
+}
